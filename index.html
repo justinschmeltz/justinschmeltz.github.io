@@ -146,7 +146,25 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a
 .hero{min-height:800px;padding-top:120px;padding-bottom:55px;gap:34px}.hero h1{font-size:clamp(65px,7.1vw,96px)}.portraitStage{height:610px}.section{padding-top:85px;padding-bottom:85px}.case{min-height:0}.step b{margin-bottom:25px}.step{min-height:135px}
 @media(max-width:980px){header{height:96px;grid-template-columns:1fr auto;grid-template-rows:52px 38px;padding:0 22px}header nav{display:flex;grid-column:1/-1;grid-row:2;justify-content:center;gap:30px;font-size:10px}.topCta{grid-column:2;grid-row:1}.hero{padding-top:130px;min-height:0}.hero h1{font-size:clamp(53px,8vw,70px)}.portraitStage{height:540px}.case{min-height:0}.section{padding-top:70px;padding-bottom:70px}}
 @media(max-width:620px){.hero h1{font-size:54px}.portraitStage{height:460px}.heroMeta{margin-top:30px}.workBrief>div{grid-template-columns:70px 1fr}.steps{grid-template-columns:1fr 1fr}.step{padding:14px;min-height:145px}.step b{font-size:22px}.step:nth-child(2){border-right:0}.step:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.28)}}
-</style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript></head>
+</style><noscript><style>.reveal{opacity:1;transform:none}</style></noscript><style>
+/* Selected work: preserve the existing Northstar experience, add Everwell. */
+.portfolioWork{padding-top:72px;padding-bottom:82px}
+.workIntro{display:flex;justify-content:space-between;align-items:end;gap:20px;padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.workIntro h2{font-size:clamp(36px,4.5vw,62px);line-height:1;margin:0;letter-spacing:-.045em}
+.projectJump{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;font-size:13px;font-weight:700}
+.projectJump a{color:var(--forest);text-decoration:underline;text-underline-offset:4px}
+.portfolioWork .workGrid{scroll-margin-top:120px}
+.portfolioWork .workGrid>*{min-width:0}
+.portfolioWork .sticky{position:relative;top:auto}
+.portfolioWork .everwellGrid{border-top:1px solid var(--line);padding-top:50px;margin-top:52px;align-items:center}
+.everwellVisual{display:block;background:#0a284b;border-radius:12px;overflow:hidden;box-shadow:0 15px 44px rgba(25,39,42,.14);transition:transform .2s}
+.everwellVisual:hover{transform:translateY(-3px)}
+.everwellVisual img{width:100%;height:auto;max-height:560px;object-fit:contain}
+.everwellCaption{font-size:12px;line-height:1.5;color:var(--muted);margin:13px 0 0}
+@media(max-width:980px){.workIntro{align-items:start;flex-direction:column;margin-bottom:30px;padding-bottom:24px}.portfolioWork .everwellGrid{padding-top:38px;margin-top:42px}.everwellVisual img{max-height:none}.portfolioWork .workGrid{gap:26px}}
+@media(max-width:620px){.portfolioWork{padding-top:53px;padding-bottom:58px}.portfolioWork .sticky h2{font-size:clamp(40px,11vw,55px)}.portfolioWork .sticky h2 em{font-size:.66em}.workBrief dd{overflow-wrap:anywhere}.projectJump{gap:10px 20px}.everwellCaption{font-size:13px}}
+</style>
+</head>
 <body>
 <a class="skip" href="#main">Skip to content</a><div class="progress"></div>
 <header>
@@ -159,7 +177,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a
     <div class="kicker">Learning &amp; Development · Enablement · AI Fluency</div>
     <h1>I design learning that <em>moves</em> work forward.</h1>
     <p class="lede">I create learning experiences, performance support, and practical systems that help people build confidence, make better decisions, and perform more effectively at work.</p>
-    <div class="actions"><a class="btn primary" href="northstar.html">View featured work <span class="arrow">↗</span></a><a class="btn" href="assets/Justin_Schmeltz_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF <span class="arrow">↗</span></a><a class="textLink" style="align-self:center" href="#story">My story →</a></div><div class="heroMeta">
+    <div class="actions"><a class="btn primary" href="#work">View selected work <span class="arrow">↓</span></a><a class="btn" href="assets/Justin_Schmeltz_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF <span class="arrow">↗</span></a><a class="textLink" style="align-self:center" href="#story">My story →</a></div><div class="heroMeta">
       <div class="stat"><strong>8+</strong><span>years designing &amp; facilitating learning</span></div>
       <div class="stat"><strong>M.Ed.</strong><span>special education</span></div>
       <div class="stat"><strong>AI</strong><span>literacy, judgment &amp; responsible use</span></div>
@@ -173,10 +191,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a
   <div class="scrolldown">scroll to explore ↓</div>
 </section>
 <div class="ticker"><div class="tickerTrack">LEARNING STRATEGY <span>●</span> FACILITATION <span>●</span> PERFORMANCE SUPPORT <span>●</span> AI FLUENCY <span>●</span> ACCESSIBILITY <span>●</span> MEASUREMENT <span>●</span> LEARNING STRATEGY <span>●</span> FACILITATION <span>●</span> PERFORMANCE SUPPORT <span>●</span> AI FLUENCY <span>●</span> ACCESSIBILITY <span>●</span> MEASUREMENT <span>●</span></div></div>
-<section id="work" class="section wrap workGrid">
+<section id="work" class="section wrap portfolioWork" aria-labelledby="workHeading">
+  <div class="workIntro"><h2 id="workHeading">Selected work</h2><div class="projectJump"><a href="#northstar-project">Northstar Labs ↓</a><a href="#everwell-project">Everwell ↓</a></div></div>
+  <article id="northstar-project" class="workGrid" aria-labelledby="northstarHeading">
   <div class="sticky reveal">
-    <div class="label">01 / Flagship case study</div>
-    <h2>Northstar Labs <em>AI Fluency at Work</em></h2>
+    <div class="label">Interactive learning prototype</div>
+    <h2 id="northstarHeading">Northstar Labs <em>AI Fluency at Work</em></h2>
     <p>Employees had access to AI, but lacked a shared way to judge when to use it and whether its output was ready. Northstar connects realistic practice, a reusable workflow, and point-of-need support.</p>
     <dl class="workBrief"><div><dt>Problem</dt><dd>Inconsistent judgment and uneven quality of AI-assisted work.</dd></div><div><dt>Solution</dt><dd>Scenario practice + workflow job aid + task-based prompt support.</dd></div><div><dt>My role</dt><dd>Needs analysis, learning strategy, experience design, prototype logic, and evaluation planning.</dd></div><div><dt>Status</dt><dd>Simulated client · high-fidelity prototype complete · proposed evaluation.</dd></div></dl><div class="actions"><a class="btn primary" href="northstar.html">Explore Northstar <span class="arrow">→</span></a></div>
   <div class="evidenceLinks"><a href="https://www.figma.com/make/Hkcf7MbAAObZLQQhS1wBrl/AI-Fluency-Learning-Prototype?t=F0Ccpp5MkEfjAvKR-20&fullscreen=1" target="_blank" rel="noopener noreferrer">Interactive prototype ↗</a><a href="assets/AI_Fluency_Workflow.pdf" target="_blank" rel="noopener noreferrer">Workflow job aid ↗</a><a href="assets/Northstar_Prompt_Library.pdf" target="_blank" rel="noopener noreferrer">Prompt library ↗</a><a href="assets/Northstar_Evaluation_Plan.pdf" target="_blank" rel="noopener noreferrer">Evaluation plan ↗</a></div></div>
@@ -196,6 +216,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a
     </div>
     <div style="position:relative;z-index:3;margin-top:24px;display:flex;justify-content:flex-end"><a class="btn" style="border-color:rgba(255,255,255,.55);color:white" href="northstar.html">Open full case study <span class="arrow">↗</span></a></div>
   </div>
+</article>
+  <article id="everwell-project" class="workGrid everwellGrid" aria-labelledby="everwellHeading">
+    <div class="sticky reveal">
+      <div class="label">Collaborative graduate case study</div>
+      <h2 id="everwellHeading">Beyond Adoption <em>Building AI Fluency at Everwell</em></h2>
+      <p>A proposed learning experience for responsible Microsoft 365 Copilot adoption at a hypothetical health insurer. The design moves claims-processing employees from policy judgment to guided prompting and independent workplace application.</p>
+      <dl class="workBrief"><div><dt>Problem</dt><dd>Uneven adoption, limited time, and uncertainty about responsible AI use.</dd></div><div><dt>Solution</dt><dd>Three self-directed activities totaling 75 minutes, with aligned performance assessments.</dd></div><div><dt>My role</dt><dd>Learning objectives, activity design, assessment planning, peer review, and cover design.</dd></div><div><dt>Status</dt><dd>University of Illinois Urbana-Champaign · EPOL 483 · completed design proposal; not implemented.</dd></div></dl>
+      <div class="actions"><a class="btn primary" href="everwell.html">Explore Everwell <span class="arrow">→</span></a></div>
+    </div>
+    <figure class="reveal" style="margin:0">
+      <a class="everwellVisual" href="everwell.html" aria-label="Explore Beyond Adoption: Building AI Fluency at Everwell"><img src="assets/everwell-cover.jpg" alt="Beyond Adoption: Building AI Fluency at Everwell Health Insurance case study cover" width="1074" height="924" loading="lazy"></a>
+      <figcaption class="everwellCaption">Original cover design from the completed graduate case study, co-designed with Danielle Bárcena.</figcaption>
+    </figure>
+  </article>
 </section>
 <section id="story" class="story">
   <div class="section wrap storyGrid">
