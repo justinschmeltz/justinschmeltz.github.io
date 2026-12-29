@@ -1,0 +1,15 @@
+/* Shared privacy controls; portfolio content/layout is otherwise unchanged. */
+.portfolio-privacy-tools { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:12px 22px; padding:18px 20px; color:#30473f; background:#f2efe9; border-top:1px solid rgba(23,26,24,.18); font:14px/1.5 Arial,Helvetica,sans-serif; }
+.portfolio-privacy-tools a,.portfolio-privacy-tools button { color:#30473f; font:inherit; text-decoration:underline; text-underline-offset:3px; }
+.portfolio-privacy-tools button { border:0; background:transparent; padding:4px; cursor:pointer; }
+.portfolio-analytics-panel { position:fixed; z-index:10000; right:20px; bottom:20px; width:min(420px,calc(100% - 40px)); max-height:calc(100dvh - 40px); overflow:auto; box-sizing:border-box; background:#fbfaf7; color:#171a18; border:1px solid #c7cec6; border-radius:12px; padding:22px; box-shadow:0 12px 40px rgba(23,26,24,.17); font:15px/1.55 Arial,Helvetica,sans-serif; }
+.portfolio-analytics-panel[hidden], .portfolio-privacy-tools [hidden] { display:none !important; }
+.portfolio-analytics-panel h2 { margin:0 0 8px; color:#30473f; font:600 18px/1.3 Arial,Helvetica,sans-serif; }
+.portfolio-analytics-panel p { margin:0 0 12px; font:inherit; }
+.portfolio-analytics-panel a { color:#30473f; text-decoration:underline; text-underline-offset:3px; }
+.portfolio-analytics-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.portfolio-analytics-actions button { min-height:44px; flex:1 1 140px; font:600 14px/1.3 Arial,Helvetica,sans-serif; border:1px solid #30473f; background:#fbfaf7; color:#30473f; border-radius:6px; padding:10px; cursor:pointer; }
+.portfolio-analytics-actions button#portfolio-analytics-accept { background:#30473f; color:#fff; }
+.portfolio-analytics-actions button:disabled { opacity:.55; cursor:not-allowed; }
+.portfolio-privacy-tools :focus-visible,.portfolio-analytics-panel:focus-visible,.portfolio-analytics-panel :focus-visible { outline:3px solid #80644f; outline-offset:3px; }
+@media (max-width:520px) { .portfolio-analytics-panel { bottom:10px; right:10px; width:calc(100% - 20px); max-height:calc(100dvh - 20px); padding:17px; } }

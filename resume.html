@@ -11,6 +11,8 @@
 @media(max-width:760px){header{padding:0 18px}.wrap{width:min(100% - 30px,1080px)}.hero{padding-top:46px}.hero h1{font-size:46px}.layout{grid-template-columns:1fr;gap:12px}.jobHead{grid-template-columns:1fr}.job .dates{text-align:left}.nav a:first-child{display:none}}
 @page{size:Letter;margin:.35in}@media print{header,.skip,.nav{display:none}.wrap{width:100%}.hero{padding:0 0 14px}.hero h1{font-size:34px;margin:8px 0 10px}.role{font-size:12px}.contact{margin-top:8px;font-size:9px}.summary{font-size:10px;line-height:1.4;margin-top:12px}.layout{grid-template-columns:180px 1fr;gap:22px;padding:18px 0}.side section,.main section{margin-bottom:18px}.sectionTitle{margin-bottom:9px;font-size:8px}.item{margin-bottom:10px}.item h3{font-size:10px}.meta{font-size:8.5px}.job{break-inside:avoid;padding-bottom:12px;margin-bottom:13px}.job h2{font-size:16px}.job .org,.job .dates{font-size:8.5px}.job ul{margin-top:8px;padding-left:14px}.job li{font-size:8.5px;line-height:1.35;margin-bottom:4px}.skill{font-size:7.5px;padding:3px 5px}.skills{gap:4px}.note{display:none}body{background:white}}
 </style>
+<link rel="stylesheet" href="assets/portfolio-analytics.css">
+<script defer src="assets/portfolio-analytics.js"></script>
 </head>
 <body>
 <a class="skip" href="#resume">Skip to resume</a>
@@ -34,5 +36,19 @@
 </section><p class="note">Web version of the downloadable résumé. Use the Resume PDF link above for the original document.</p></div>
 </div>
 </main>
+
+<div class="portfolio-privacy-tools" aria-label="Site privacy">
+  <a href="privacy.html">Privacy &amp; analytics</a>
+  <button type="button" id="portfolio-analytics-preferences" aria-controls="portfolio-analytics-panel" aria-expanded="false" hidden>Analytics preferences</button>
+</div>
+<section class="portfolio-analytics-panel" id="portfolio-analytics-panel" role="region" aria-labelledby="portfolio-analytics-title" tabindex="-1" hidden>
+  <h2 id="portfolio-analytics-title">Optional website analytics</h2>
+  <p id="portfolio-analytics-status">Optional analytics helps me understand how visitors use this portfolio.</p>
+  <p>Google Analytics measures visits and project engagement if you allow it. <a href="privacy.html">Privacy details</a>. You can change your choice anytime.</p>
+  <div class="portfolio-analytics-actions">
+    <button type="button" id="portfolio-analytics-decline">Decline</button>
+    <button type="button" id="portfolio-analytics-accept">Allow analytics</button>
+  </div>
+</section>
 </body>
 </html>

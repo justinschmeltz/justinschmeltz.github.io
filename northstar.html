@@ -37,6 +37,8 @@ footer{padding:95px 52px;background:var(--forest);color:#fff}.footerGrid{display
 @media(max-width:620px){h1{font-size:58px}.heroMeta,.signals,.measures{grid-template-columns:1fr}.meta{border-right:0!important;border-bottom:1px solid var(--ink)!important}.meta:last-child{border-bottom:0!important}.sectionHead h2,.scenarioIntro h2,.supportIntro h2,.measure h2,.decisionsSec h2,.reflection h2{font-size:52px}.outcome{grid-template-columns:1fr;padding:35px}.stage{padding:25px}.stageQuestion{font-size:43px}.stageCards,.workflow{grid-template-columns:1fr}.wf{border-right:0;border-bottom:1px solid var(--ink)}.wf:last-child{border-bottom:0}.artifactTabs{grid-template-columns:1fr}.artifactTabs button+button{border-left:0;border-top:1px solid var(--ink)}.ingredients{grid-template-columns:1fr}.footerGrid h2{font-size:53px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="assets/portfolio-analytics.css">
+<script defer src="assets/portfolio-analytics.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -235,4 +237,18 @@ const promptData=[
 const pmenu=[...document.querySelectorAll('[data-prompt]')],ingredients=document.getElementById('ingredients');function setPrompt(i){pmenu.forEach((b,j)=>b.classList.toggle('active',i===j));const d=promptData[i];document.getElementById('promptTitle').textContent=d.t;document.getElementById('promptDesc').textContent=d.d;ingredients.innerHTML=d.ings.map(x=>`<div class="ingredient"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');document.getElementById('promptExample').textContent=d.ex;}pmenu.forEach((b,i)=>b.addEventListener('click',()=>setPrompt(i)));setPrompt(0);
 document.querySelectorAll('.acc>button').forEach(btn=>btn.addEventListener('click',()=>{const open=btn.parentElement.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));}));
 </script>
+
+<div class="portfolio-privacy-tools" aria-label="Site privacy">
+  <a href="privacy.html">Privacy &amp; analytics</a>
+  <button type="button" id="portfolio-analytics-preferences" aria-controls="portfolio-analytics-panel" aria-expanded="false" hidden>Analytics preferences</button>
+</div>
+<section class="portfolio-analytics-panel" id="portfolio-analytics-panel" role="region" aria-labelledby="portfolio-analytics-title" tabindex="-1" hidden>
+  <h2 id="portfolio-analytics-title">Optional website analytics</h2>
+  <p id="portfolio-analytics-status">Optional analytics helps me understand how visitors use this portfolio.</p>
+  <p>Google Analytics measures visits and project engagement if you allow it. <a href="privacy.html">Privacy details</a>. You can change your choice anytime.</p>
+  <div class="portfolio-analytics-actions">
+    <button type="button" id="portfolio-analytics-decline">Decline</button>
+    <button type="button" id="portfolio-analytics-accept">Allow analytics</button>
+  </div>
+</section>
 </body></html>

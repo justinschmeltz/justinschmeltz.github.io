@@ -182,6 +182,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a
   .hero .belief{position:relative;inset:auto;width:auto;margin:0 14px}
 }
 </style>
+<link rel="stylesheet" href="assets/portfolio-analytics.css">
+<script defer src="assets/portfolio-analytics.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a><div class="progress"></div>
@@ -309,5 +311,19 @@ const content=[
 const steps=[...document.querySelectorAll('.step')];
 steps.forEach((s,i)=>s.addEventListener('click',()=>{steps.forEach(x=>x.classList.remove('active'));s.classList.add('active');const c=content[i];document.getElementById('artifactName').textContent=c.name;document.getElementById('stageTitle').textContent=c.title;document.getElementById('stageText').textContent=c.text;document.getElementById('mini1').innerHTML='<b>Design focus</b><br>'+c.m1+' <span style="float:right">→</span>';document.getElementById('mini2').innerHTML='<b>Takeaway</b><br>'+c.m2+' <span style="float:right">→</span>';}));
 </script>
-<script>document.querySelectorAll('.step').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.step').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));</script></body>
+<script>document.querySelectorAll('.step').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.step').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));</script>
+<div class="portfolio-privacy-tools" aria-label="Site privacy">
+  <a href="privacy.html">Privacy &amp; analytics</a>
+  <button type="button" id="portfolio-analytics-preferences" aria-controls="portfolio-analytics-panel" aria-expanded="false" hidden>Analytics preferences</button>
+</div>
+<section class="portfolio-analytics-panel" id="portfolio-analytics-panel" role="region" aria-labelledby="portfolio-analytics-title" tabindex="-1" hidden>
+  <h2 id="portfolio-analytics-title">Optional website analytics</h2>
+  <p id="portfolio-analytics-status">Optional analytics helps me understand how visitors use this portfolio.</p>
+  <p>Google Analytics measures visits and project engagement if you allow it. <a href="privacy.html">Privacy details</a>. You can change your choice anytime.</p>
+  <div class="portfolio-analytics-actions">
+    <button type="button" id="portfolio-analytics-decline">Decline</button>
+    <button type="button" id="portfolio-analytics-accept">Allow analytics</button>
+  </div>
+</section>
+</body>
 </html>

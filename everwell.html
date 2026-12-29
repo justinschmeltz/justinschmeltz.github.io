@@ -18,6 +18,8 @@
 @media(max-width:760px){html{scroll-padding-top:118px}.wrap{padding-left:21px;padding-right:21px}.hero,.sectionHead,.reflection{grid-template-columns:1fr;gap:22px}.hero{padding-top:35px;padding-bottom:34px}.hero h1{font-size:clamp(46px,10vw,65px);margin:11px 0 18px}.lede{font-size:18px}.cover{max-width:510px}.headerInner{min-height:58px}.subnav{gap:15px}.section{padding-top:38px;padding-bottom:38px}.journey,.evidence,.designGrid,.barriers{grid-template-columns:1fr;gap:13px}.barriers{background:transparent;border:0}.barrier{border:1px solid var(--line);border-radius:6px}.evaluation{grid-template-columns:1fr;gap:22px}.facts{grid-template-columns:1fr;padding:10px 0}.fact,.fact:first-child{padding:13px 0;border-right:0;border-bottom:1px solid var(--line)}.fact:last-child{border:0}.reflection{padding:25px;margin:32px 0}.reflection h2{font-size:34px}.module h3,.assessment h3{font-size:28px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
 </style>
+<link rel="stylesheet" href="assets/portfolio-analytics.css">
+<script defer src="assets/portfolio-analytics.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -46,4 +48,18 @@
 </div><div class="evaluation"><div><h3>Evaluate and improve</h3><p>Review knowledge-check patterns and prompting gaps to target microlearning, additional examples, and guided practice. Collect learner feedback and submitted summaries to inform the next iteration.</p></div><div><h3>Verify performance</h3><p>The proposed evaluation includes a random 10% review of submitted summaries against the rubric, followed by an executive briefing on learner progress and recommended supports. No implementation or measured results are claimed.</p></div></div></section>
 <section class="reflection" aria-labelledby="reflection-title"><h2 id="reflection-title">Reflection &amp; next steps</h2><p>This project strengthened my approach to enterprise learning design: start with the work, define observable performance, choose technology that serves the objective, and design feedback that supports transfer. The next step would be to prototype, accessibility-test, pilot with representative learners, and refine using evidence.</p></section>
 <footer class="footer"><span>Designed with Danielle Bárcena · EPOL 483 · Fall 2026</span><div class="footerLinks"><a href="northstar.html">Explore Northstar →</a><a href="index.html#work">← Back to selected work</a></div></footer>
-</main></body></html>
+</main>
+<div class="portfolio-privacy-tools" aria-label="Site privacy">
+  <a href="privacy.html">Privacy &amp; analytics</a>
+  <button type="button" id="portfolio-analytics-preferences" aria-controls="portfolio-analytics-panel" aria-expanded="false" hidden>Analytics preferences</button>
+</div>
+<section class="portfolio-analytics-panel" id="portfolio-analytics-panel" role="region" aria-labelledby="portfolio-analytics-title" tabindex="-1" hidden>
+  <h2 id="portfolio-analytics-title">Optional website analytics</h2>
+  <p id="portfolio-analytics-status">Optional analytics helps me understand how visitors use this portfolio.</p>
+  <p>Google Analytics measures visits and project engagement if you allow it. <a href="privacy.html">Privacy details</a>. You can change your choice anytime.</p>
+  <div class="portfolio-analytics-actions">
+    <button type="button" id="portfolio-analytics-decline">Decline</button>
+    <button type="button" id="portfolio-analytics-accept">Allow analytics</button>
+  </div>
+</section>
+</body></html>
